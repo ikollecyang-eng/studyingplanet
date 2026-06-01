@@ -1,0 +1,16 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/LoginPage",
+    "pages/PaperListPage",
+    "pages/PaperDetailPage",
+    "pages/StudyPlanPage",
+    "pages/MemberPage",
+    "pages/AIChatPage",
+    "pages/CheckInPage",
+    "pages/NotificationPage",
+    "pages/SettingsPage",
+    "pages/MockExamPage",
+    "pages/TabletHomePage"
+  ]
+}

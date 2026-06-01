@@ -1,0 +1,8 @@
+{
+  "string": [
+    { "name": "module_desc",                "value": "KaoDianXingQiu" },
+    { "name": "EntryAbility_desc",          "value": "KaoDianXingQiu" },
+    { "name": "EntryAbility_label",         "value": "考点星球" },
+    { "name": "permission_internet_reason", "value": "Network access for exam data" }
+  ]
+}
